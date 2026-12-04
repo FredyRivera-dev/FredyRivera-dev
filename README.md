@@ -10,6 +10,9 @@
 * 📝 Visit my [Blog](https://fredy-rivera-dev-portafolio.vercel.app/blog)
 * 🤗 My AI models and datasets on [HuggingFace](https://huggingface.co/FredyRivera-dev)
 *  **My Own Initiatives:** **[Aquiles-ai](https://github.com/Aquiles-ai)** - AI Solutions Ecosystem focused on AI Enterprise and inference optimization - [View on HuggingFace](https://huggingface.co/Aquiles-ai)
+*  💼 **Open to freelance work:** backend, RAG pipelines, LLM integrations and inference servers. Contact me at [fredyriveraacevedo13@gmail.com
+](fredyriveraacevedo13@gmail.com
+)
 
 ## Contributions to open source projects:
 
@@ -21,6 +24,15 @@
 
 
 </p>
+
+## Open to freelance
+
+I'm available for freelance and part-time projects:
+
+* Backend APIs in Python, TypeScript and Go
+* RAG pipelines and LLM or agent integrations
+* Self-hosted inference servers for AI models
+* Full-stack web apps with Next.js
 
 # Stats
 
